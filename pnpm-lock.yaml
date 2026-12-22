@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@yamat47/playmaker':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.6.0
+        version: 0.6.0
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.11
@@ -497,8 +497,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@yamat47/playmaker@0.4.0':
-    resolution: {integrity: sha512-LbNbFOSrnPk5tNEa5CRLNkjiOTju5snD48rLbBob8T5ikz0q1m2vpeiADBQNItcDQ7F/wgDKRHVoLp5G/kdcZg==}
+  '@yamat47/playmaker@0.6.0':
+    resolution: {integrity: sha512-bgZdXBoKg8uIFD1tzH5aq0nDzXgtMuGTs+flv7j3+Oy3G/eqDobvUF5Ja/UJqCy3ZSGjM1fUgZNmH35sj7K1mQ==}
 
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
@@ -834,7 +834,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@yamat47/playmaker@0.4.0': {}
+  '@yamat47/playmaker@0.6.0': {}
 
   detect-libc@2.1.2: {}
 
