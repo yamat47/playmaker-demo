@@ -46,6 +46,8 @@ const PAGE = {
   },
   exported: { en: "Exported a PNG ({size} KB).", ja: "PNG を書き出しました（{size} KB）。" },
   exportFailed: { en: "PNG export failed: {reason}", ja: "PNG の書き出しに失敗しました: {reason}" },
+  beyondLead: { en: "Making a playbook for your team?", ja: "チームのプレーブックを作るなら" },
+  beyondLink: { en: "Put your plays together in AirRaid", ja: "AirRaid でプレーをまとめる" },
   builtWith: { en: "Built with", ja: "このページは" },
   siteSource: { en: "Source of this page", ja: "このページのソース" },
   mobileNotice: {
